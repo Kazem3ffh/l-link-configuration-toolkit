@@ -40,32 +40,12 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "52.56.225.158",
+        "address": "3.76.80.41",
         "port": 443,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+        "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
       },
       "tag": "l-01-ss"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "address": "3.71.42.237",
-        "port": 443,
-        "id": "632a4f96-e02f-4f9f-a995-8a5f1ffffd04",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.amazon.com",
-          "fingerprint": "chrome",
-          "password": "B2ZQo5nrMuDMDePWEcLkJB41hYRMkguc6FzbMm4cYyI"
-        }
-      },
-      "tag": "l-02-vless"
     },
     {
       "protocol": "vless",
@@ -85,7 +65,17 @@
           "password": "ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts"
         }
       },
-      "tag": "l-03-vless"
+      "tag": "l-02-vless"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "52.56.225.158",
+        "port": 443,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+      },
+      "tag": "l-03-ss"
     },
     {
       "tag": "direct",
