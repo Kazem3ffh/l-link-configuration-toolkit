@@ -40,22 +40,32 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "3.76.80.41",
-        "port": 443,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-      },
-      "tag": "l-01-ss"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
         "address": "52.56.151.100",
         "port": 443,
         "method": "2022-blake3-chacha20-poly1305",
         "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
       },
-      "tag": "l-02-ss"
+      "tag": "l-01-ss"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "address": "63.190.58.144",
+        "port": 443,
+        "id": "632a4f96-e02f-4f9f-a995-8a5f1ffffd04",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.amazon.com",
+          "fingerprint": "chrome",
+          "password": "B2ZQo5nrMuDMDePWEcLkJB41hYRMkguc6FzbMm4cYyI"
+        }
+      },
+      "tag": "l-02-vless"
     },
     {
       "protocol": "vless",
