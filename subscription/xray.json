@@ -48,6 +48,16 @@
       "tag": "l-01-ss"
     },
     {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "3.125.46.249",
+        "port": 443,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      },
+      "tag": "l-02-ss"
+    },
+    {
       "protocol": "vless",
       "settings": {
         "address": "108.130.38.8",
@@ -65,7 +75,7 @@
           "password": "ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts"
         }
       },
-      "tag": "l-02-vless"
+      "tag": "l-03-vless"
     },
     {
       "tag": "direct",
