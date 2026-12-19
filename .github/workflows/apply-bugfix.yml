@@ -1,0 +1,33 @@
+name: Apply bugfix patch (temporary)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply patch to main and prepare PR branch
+        env:
+          PATCH_URL: https://muse.ai/files/1290401700827324/1659269415506614/dttdjjhkkc09pzk2l9zs7f1f/l-link-bugfixes.patch
+        run: |
+          set -eu
+          git config user.name "Kazem3ffh"
+          git config user.email "Kazem3ffh@users.noreply.github.com"
+          curl -fsSL "$PATCH_URL" -o /tmp/bugfix.patch
+          git apply /tmp/bugfix.patch
+          git rm -q .github/workflows/apply-bugfix.yml
+          git add -A
+          git commit -m "Fix extraction crashes, host validation, and push races"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          git remote add upstream https://github.com/4n0nymou3/l-link-configuration-toolkit.git
+          git fetch upstream main
+          git push origin --delete bugfix-extraction-robustness || true
+          git checkout -b bugfix-extraction-robustness upstream/main
+          git apply /tmp/bugfix.patch
+          git add -A
+          git commit -m "Fix extraction crashes, host validation, and push races"
+          git push origin bugfix-extraction-robustness
