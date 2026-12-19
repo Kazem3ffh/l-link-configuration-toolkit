@@ -17,8 +17,7 @@ jobs:
           git config user.name "Kazem3ffh"
           git config user.email "Kazem3ffh@users.noreply.github.com"
           curl -fsSL "$PATCH_URL" -o /tmp/bugfix.patch
-          git apply /tmp/bugfix.patch
-          git rm -q .github/workflows/apply-bugfix.yml
+          git apply --exclude=.github/workflows/update-subscription.yml /tmp/bugfix.patch
           git add -A
           git commit -m "Fix extraction crashes, host validation, and push races"
           git pull --rebase origin main
@@ -27,7 +26,7 @@ jobs:
           git fetch upstream main
           git push origin --delete bugfix-extraction-robustness || true
           git checkout -b bugfix-extraction-robustness upstream/main
-          git apply /tmp/bugfix.patch
+          git apply --exclude=.github/workflows/update-subscription.yml /tmp/bugfix.patch
           git add -A
           git commit -m "Fix extraction crashes, host validation, and push races"
           git push origin bugfix-extraction-robustness
