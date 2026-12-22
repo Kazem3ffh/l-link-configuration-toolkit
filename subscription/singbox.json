@@ -47,8 +47,7 @@
         "👽 Anonymous L 🌐",
         "🇩🇪 Germany · Frankfurt · SS",
         "🇩🇪 Germany · Frankfurt · SS #2",
-        "🇩🇪 Germany · Frankfurt · SS #3",
-        "🇩🇪 Germany · Frankfurt · SS #4"
+        "🇩🇪 Germany · Frankfurt · SS #3"
       ],
       "default": "👽 Anonymous L 🌐"
     },
@@ -58,8 +57,7 @@
       "outbounds": [
         "🇩🇪 Germany · Frankfurt · SS",
         "🇩🇪 Germany · Frankfurt · SS #2",
-        "🇩🇪 Germany · Frankfurt · SS #3",
-        "🇩🇪 Germany · Frankfurt · SS #4"
+        "🇩🇪 Germany · Frankfurt · SS #3"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -88,14 +86,6 @@
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "q299MGTYmDFfB20eoCf2vqF2i+jAbNjdCYopotLQpDg="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 Germany · Frankfurt · SS #4",
-      "server": "52.59.240.218",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "direct",
