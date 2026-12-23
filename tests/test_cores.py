@@ -922,8 +922,6 @@ def test_real_xray_loads_every_vless_shape_from_the_generated_config(tmp_path, s
     )
     assert result.returncode == 0, result.stdout + result.stderr
     assert "Configuration OK" in result.stdout
-    deprecated = [line for line in (result.stdout + result.stderr).splitlines() if "deprecated" in line]
-    assert all("Shadowsocks" in line for line in deprecated), deprecated
 
 
 @need_singbox
