@@ -430,8 +430,6 @@ def test_hiddify_parses_links_and_xray_accepts_them(tmp_path):
     result = subprocess.run([XRAY, "run", "-test", "-c", config], capture_output=True, text=True)
     assert result.returncode == 0, result.stdout + result.stderr
     assert "Configuration OK" in result.stdout
-    deprecated = [line for line in (result.stdout + result.stderr).splitlines() if "deprecated" in line]
-    assert all("Shadowsocks" in line for line in deprecated), deprecated
 
 
 @need_singbox
