@@ -47,7 +47,8 @@
         "👽 Anonymous L 🌐",
         "🇩🇪 Germany · Frankfurt · SS",
         "🇩🇪 Germany · Frankfurt · SS #2",
-        "🇩🇪 Germany · Frankfurt · SS #3"
+        "🇩🇪 Germany · Frankfurt · SS #3",
+        "🇩🇪 Germany · Frankfurt · SS #4"
       ],
       "default": "👽 Anonymous L 🌐"
     },
@@ -57,7 +58,8 @@
       "outbounds": [
         "🇩🇪 Germany · Frankfurt · SS",
         "🇩🇪 Germany · Frankfurt · SS #2",
-        "🇩🇪 Germany · Frankfurt · SS #3"
+        "🇩🇪 Germany · Frankfurt · SS #3",
+        "🇩🇪 Germany · Frankfurt · SS #4"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -66,6 +68,22 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 Germany · Frankfurt · SS",
+      "server": "15.236.142.214",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 Germany · Frankfurt · SS #2",
+      "server": "3.71.206.208",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 Germany · Frankfurt · SS #3",
       "server": "3.10.139.148",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -73,19 +91,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 Germany · Frankfurt · SS #2",
+      "tag": "🇩🇪 Germany · Frankfurt · SS #4",
       "server": "108.130.106.108",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "b+JriLNowIuuhkiXpoAUDr5TObMTcoygkPDjw/pd+OM="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 Germany · Frankfurt · SS #3",
-      "server": "15.236.142.214",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
     },
     {
       "type": "direct",
