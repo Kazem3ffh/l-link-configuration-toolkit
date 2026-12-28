@@ -60,22 +60,12 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "15.188.246.76",
-        "port": 443,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-      },
-      "tag": "l-03-ss"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
         "address": "34.245.185.163",
         "port": 443,
         "method": "2022-blake3-chacha20-poly1305",
         "password": "FrZPeL4M09OM6DX13TTqzfWXZsk6Laac7eAy2h58k04="
       },
-      "tag": "l-04-ss"
+      "tag": "l-03-ss"
     },
     {
       "tag": "direct",
