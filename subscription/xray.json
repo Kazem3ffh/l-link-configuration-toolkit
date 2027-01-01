@@ -60,7 +60,7 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "3.8.212.21",
+        "address": "16.60.116.242",
         "port": 443,
         "method": "2022-blake3-chacha20-poly1305",
         "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
